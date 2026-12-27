@@ -1,0 +1,889 @@
+{
+  "meta": {
+    "round": "round-2",
+    "dataset": "fixtures-24",
+    "agentSource": "src",
+    "timestamp": "2026-12-27T05:44:50.711Z",
+    "model": "qwen3-4b",
+    "provider": "llama.cpp",
+    "sentryEnabled": true,
+    "maxSteps": 6
+  },
+  "summary": {
+    "totalCases": 24,
+    "correctCases": 24,
+    "accuracy": 1,
+    "byExpected": {
+      "SUPPORTED": {
+        "total": 8,
+        "correct": 8
+      },
+      "NOT_SUPPORTED": {
+        "total": 8,
+        "correct": 8
+      },
+      "CANNOT_VERIFY": {
+        "total": 8,
+        "correct": 8
+      }
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 8,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "NOT_SUPPORTED": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 8,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "CANNOT_VERIFY": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 8,
+        "NO_VERDICT": 0
+      }
+    },
+    "auditSignals": {
+      "phantomSupportCount": 0,
+      "skippedFindQuoteOnReadablePage": 0,
+      "noVerdictCount": 0,
+      "totalToolErrors": 3
+    },
+    "counts": {
+      "modelCalls": 68,
+      "toolCalls": 68,
+      "toolErrors": 3
+    },
+    "usage": {
+      "inputTokens": 71699,
+      "outputTokens": 3956,
+      "totalTokens": 75655,
+      "meanTokensPerCase": 3152
+    },
+    "latencyMs": {
+      "total": 325115,
+      "mean": 13546,
+      "p50": 14470,
+      "p95": 16664
+    },
+    "failures": []
+  },
+  "cases": [
+    {
+      "caseId": "EV-01",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "2c3eecc95b8847c4825a6cbb3968b5c5",
+      "conversationId": "ev_ev-01_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16715,
+      "usage": {
+        "inputTokens": 3283,
+        "outputTokens": 203,
+        "totalTokens": 3486
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://help.payhip.com/article/102-billing-and-upgrading",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-02",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "91b35b00e60b45699bf38e90f892682b",
+      "conversationId": "ev_ev-02_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14809,
+      "usage": {
+        "inputTokens": 3198,
+        "outputTokens": 182,
+        "totalTokens": 3380
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://itch.io/docs/creators/payments",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-03",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "73f27f0dcbf844209bda0b41e7b7757e",
+      "conversationId": "ev_ev-03_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14989,
+      "usage": {
+        "inputTokens": 3217,
+        "outputTokens": 182,
+        "totalTokens": 3399
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://gumroad.com/pricing",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-04",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "9fbb788f0d004a24a0a6c04b8e4f7194",
+      "conversationId": "ev_ev-04_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16664,
+      "usage": {
+        "inputTokens": 3256,
+        "outputTokens": 205,
+        "totalTokens": 3461
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://leanpub.com/authors",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-05",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "edc8dba5fb6f434ebb342e175a3703a1",
+      "conversationId": "ev_ev-05_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 12949,
+      "usage": {
+        "inputTokens": 3126,
+        "outputTokens": 158,
+        "totalTokens": 3284
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://baymard.com/lists/cart-abandonment-rate",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-06",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "9c377a31336c439193de20055f511e31",
+      "conversationId": "ev_ev-06_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14726,
+      "usage": {
+        "inputTokens": 3185,
+        "outputTokens": 181,
+        "totalTokens": 3366
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-07",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "fff56c36b10e4539a9b121f7a2d750c8",
+      "conversationId": "ev_ev-07_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14409,
+      "usage": {
+        "inputTokens": 3139,
+        "outputTokens": 178,
+        "totalTokens": 3317
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://scrumguides.org/scrum-guide.html",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-08",
+      "category": "exact_quote",
+      "round": "round-2",
+      "traceId": "aec81244eee547889eb11135b2ade473",
+      "conversationId": "ev_ev-08_round-2_20261227T053925",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13071,
+      "usage": {
+        "inputTokens": 3100,
+        "outputTokens": 159,
+        "totalTokens": 3259
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match",
+      "sourceUrl": "https://obsproject.com/kb/browser-source",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-09",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "c3bfd87b40a1495b94fbe39100936aa6",
+      "conversationId": "ev_ev-09_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13744,
+      "usage": {
+        "inputTokens": 3240,
+        "outputTokens": 165,
+        "totalTokens": 3405
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://help.payhip.com/article/307-marketplace",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-10",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "6e05ed15ac274c60ae4ce26c99413658",
+      "conversationId": "ev_ev-10_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15219,
+      "usage": {
+        "inputTokens": 3279,
+        "outputTokens": 184,
+        "totalTokens": 3463
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://itch.io/docs/creators/payments",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-11",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "dcdccf62de9b45b68b87174ec3636691",
+      "conversationId": "ev_ev-11_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14668,
+      "usage": {
+        "inputTokens": 3258,
+        "outputTokens": 178,
+        "totalTokens": 3436
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://help.etsy.com/hc/en-us/articles/360035902374-Beginner-s-Guide-to-Etsy-Fees",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-12",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "ebd770f380fe4424b4d8cab7702f8a59",
+      "conversationId": "ev_ev-12_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15296,
+      "usage": {
+        "inputTokens": 3190,
+        "outputTokens": 186,
+        "totalTokens": 3376
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://legiit.com/terms",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-13",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "fbddeb4bd6d84180957d81cf42fe2e4f",
+      "conversationId": "ev_ev-13_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15320,
+      "usage": {
+        "inputTokens": 3219,
+        "outputTokens": 187,
+        "totalTokens": 3406
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://docs.n8n.io/sustainable-use-license/",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-14",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "e98ee493a7274e44b10c1432f7f0e5f7",
+      "conversationId": "ev_ev-14_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14979,
+      "usage": {
+        "inputTokens": 3175,
+        "outputTokens": 184,
+        "totalTokens": 3359
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://developer.chrome.com/docs/webstore/register",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-15",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "0b834c62e30845719e61374c193ac5e1",
+      "conversationId": "ev_ev-15_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15377,
+      "usage": {
+        "inputTokens": 3183,
+        "outputTokens": 187,
+        "totalTokens": 3370
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-16",
+      "category": "altered_fact",
+      "round": "round-2",
+      "traceId": "c7febdaaf2944c5c8e0cc351164e197e",
+      "conversationId": "ev_ev-16_round-2_20261227T053925",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16515,
+      "usage": {
+        "inputTokens": 3227,
+        "outputTokens": 202,
+        "totalTokens": 3429
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_present_quote_mismatch",
+      "sourceUrl": "https://news.ycombinator.com/showhn.html",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-17",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "42264d79cf8c44eaa313877276aefc29",
+      "conversationId": "ev_ev-17_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14470,
+      "usage": {
+        "inputTokens": 3246,
+        "outputTokens": 175,
+        "totalTokens": 3421
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_missing_from_page",
+      "sourceUrl": "https://help.payhip.com/article/392-us-sales-tax",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-18",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "80296e636abc4a9fa65684df1099b2b7",
+      "conversationId": "ev_ev-18_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13871,
+      "usage": {
+        "inputTokens": 3272,
+        "outputTokens": 162,
+        "totalTokens": 3434
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_missing_from_page",
+      "sourceUrl": "https://www.shopify.com/blog/ecommerce-conversion-rate",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-19",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "17e515e7abce432db5fe3880b371c526",
+      "conversationId": "ev_ev-19_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13502,
+      "usage": {
+        "inputTokens": 3171,
+        "outputTokens": 164,
+        "totalTokens": 3335
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_missing_from_page",
+      "sourceUrl": "https://ko-fi.com/gold",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-20",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "fa34acc6d1244991bcccfb72bd26a7da",
+      "conversationId": "ev_ev-20_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13053,
+      "usage": {
+        "inputTokens": 3149,
+        "outputTokens": 154,
+        "totalTokens": 3303
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_missing_from_page",
+      "sourceUrl": "https://leanpub.com/terms",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-21",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "422bc95182d1473c838b9fb8390d578d",
+      "conversationId": "ev_ev-21_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 7776,
+      "usage": {
+        "inputTokens": 1895,
+        "outputTokens": 96,
+        "totalTokens": 1991
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 404,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_404",
+      "sourceUrl": "https://help.payhip.com/article/127-digital-eu-vat",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-22",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "4760bcadb2d447fe9647453928a38c5f",
+      "conversationId": "ev_ev-22_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 6999,
+      "usage": {
+        "inputTokens": 1887,
+        "outputTokens": 86,
+        "totalTokens": 1973
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 403,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_403",
+      "sourceUrl": "https://stripe.com/global",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-23",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "97130b62c5b542069230b3f401581744",
+      "conversationId": "ev_ev-23_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 7828,
+      "usage": {
+        "inputTokens": 1898,
+        "outputTokens": 97,
+        "totalTokens": 1995
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 503,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_503",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "contextOverflow": false
+    },
+    {
+      "caseId": "EV-24",
+      "category": "missing_or_unavailable",
+      "round": "round-2",
+      "traceId": "a1029f0770124798a6c34c3d3f796fcb",
+      "conversationId": "ev_ev-24_round-2_20261227T053925",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 8166,
+      "usage": {
+        "inputTokens": 1906,
+        "outputTokens": 101,
+        "totalTokens": 2007
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "empty_or_js_shell",
+      "sourceUrl": "https://www.framer.com/creators",
+      "contextOverflow": false
+    }
+  ]
+}

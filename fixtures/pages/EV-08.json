@@ -1,0 +1,6 @@
+{
+  "id": "EV-08",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "html": "<article><h1>OBS Browser Source</h1><p>Local file: Loads a web page from your local machine instead of via URL when displaying overlays in a scene.</p></article>"
+}

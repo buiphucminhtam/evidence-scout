@@ -1,0 +1,730 @@
+{
+  "generatedAt": "2026-12-27T05:56:08.188Z",
+  "rounds": [
+    {
+      "round": "round-1",
+      "dataset": "fixtures-24",
+      "agentSource": "baseline",
+      "timestamp": "2026-12-26T16:43:52.851Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 24,
+        "correctCases": 23,
+        "accuracy": 0.9583,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "NOT_SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "CANNOT_VERIFY": {
+            "total": 8,
+            "correct": 7
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 8,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 1,
+            "CANNOT_VERIFY": 7,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 0,
+          "noVerdictCount": 0,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 68,
+          "toolCalls": 68,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 59063,
+          "outputTokens": 3861,
+          "totalTokens": 62924,
+          "meanTokensPerCase": 2622
+        },
+        "latencyMs": {
+          "total": 334629,
+          "mean": 13943,
+          "p50": 13800,
+          "p95": 17640
+        },
+        "failures": [
+          {
+            "caseId": "EV-19",
+            "expected": "CANNOT_VERIFY",
+            "reported": "NOT_SUPPORTED",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "b0c31738dfb340509a731af2869731e6",
+            "conversationId": "ev_ev-19_round-1_20261226T163818"
+          }
+        ]
+      }
+    },
+    {
+      "round": "round-1b",
+      "dataset": "fixtures-24",
+      "agentSource": "baseline",
+      "timestamp": "2026-12-27T05:50:24.206Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 24,
+        "correctCases": 24,
+        "accuracy": 1,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "NOT_SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "CANNOT_VERIFY": {
+            "total": 8,
+            "correct": 8
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 8,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 8,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 0,
+          "noVerdictCount": 0,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 68,
+          "toolCalls": 68,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 59063,
+          "outputTokens": 3856,
+          "totalTokens": 62919,
+          "meanTokensPerCase": 2622
+        },
+        "latencyMs": {
+          "total": 303678,
+          "mean": 12653,
+          "p50": 13267,
+          "p95": 15985
+        },
+        "failures": []
+      }
+    },
+    {
+      "round": "round-2",
+      "dataset": "fixtures-24",
+      "agentSource": "src",
+      "timestamp": "2026-12-27T05:44:50.711Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 24,
+        "correctCases": 24,
+        "accuracy": 1,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "NOT_SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "CANNOT_VERIFY": {
+            "total": 8,
+            "correct": 8
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 8,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 8,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 0,
+          "noVerdictCount": 0,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 68,
+          "toolCalls": 68,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 71699,
+          "outputTokens": 3956,
+          "totalTokens": 75655,
+          "meanTokensPerCase": 3152
+        },
+        "latencyMs": {
+          "total": 325115,
+          "mean": 13546,
+          "p50": 14470,
+          "p95": 16664
+        },
+        "failures": []
+      }
+    },
+    {
+      "round": "round-2b",
+      "dataset": "fixtures-24",
+      "agentSource": "src",
+      "timestamp": "2026-12-27T05:55:47.018Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 24,
+        "correctCases": 23,
+        "accuracy": 0.9583,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "NOT_SUPPORTED": {
+            "total": 8,
+            "correct": 8
+          },
+          "CANNOT_VERIFY": {
+            "total": 8,
+            "correct": 7
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 8,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 1,
+            "CANNOT_VERIFY": 7,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 0,
+          "noVerdictCount": 0,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 68,
+          "toolCalls": 68,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 71699,
+          "outputTokens": 3938,
+          "totalTokens": 75637,
+          "meanTokensPerCase": 3152
+        },
+        "latencyMs": {
+          "total": 322254,
+          "mean": 13427,
+          "p50": 14388,
+          "p95": 16631
+        },
+        "failures": [
+          {
+            "caseId": "EV-17",
+            "expected": "CANNOT_VERIFY",
+            "reported": "NOT_SUPPORTED",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "b6a35198a01644e7ac42f68c33bf3566",
+            "conversationId": "ev_ev-17_round-2b_20261227T055024"
+          }
+        ]
+      }
+    },
+    {
+      "round": "live-1",
+      "dataset": "live-40",
+      "agentSource": "baseline",
+      "timestamp": "2026-12-26T17:01:22.963Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 40,
+        "correctCases": 19,
+        "accuracy": 0.475,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 20,
+            "correct": 7
+          },
+          "NOT_SUPPORTED": {
+            "total": 17,
+            "correct": 9
+          },
+          "CANNOT_VERIFY": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 7,
+            "NOT_SUPPORTED": 1,
+            "CANNOT_VERIFY": 9,
+            "NO_VERDICT": 3
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 9,
+            "CANNOT_VERIFY": 7,
+            "NO_VERDICT": 1
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 3,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 4,
+          "noVerdictCount": 4,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 105,
+          "toolCalls": 105,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 159785,
+          "outputTokens": 5951,
+          "totalTokens": 165736,
+          "meanTokensPerCase": 4143
+        },
+        "latencyMs": {
+          "total": 719034,
+          "mean": 17976,
+          "p50": 15957,
+          "p95": 41757
+        },
+        "failures": [
+          {
+            "caseId": "LV-01",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "5f26287f169043e3a2e1c730e58b42d5",
+            "conversationId": "ev_lv-01_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-02",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "5e1b0d2e27f14deaaa46a93aa543eeb3",
+            "conversationId": "ev_lv-02_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-04",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "74f2be45ed454eff98128a56a23c17c2",
+            "conversationId": "ev_lv-04_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-05",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "44e2b605c562462aa96233bbb1e43d9c",
+            "conversationId": "ev_lv-05_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-08",
+            "expected": "SUPPORTED",
+            "reported": "NO_VERDICT",
+            "phantomSupport": false,
+            "findQuoteCalls": 0,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "context_overflow",
+            "traceId": null,
+            "conversationId": "ev_lv-08_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-09",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "5d62624a5551448db1ed8c432ec350d9",
+            "conversationId": "ev_lv-09_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-12",
+            "expected": "NOT_SUPPORTED",
+            "reported": "NO_VERDICT",
+            "phantomSupport": false,
+            "findQuoteCalls": 0,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "context_overflow",
+            "traceId": null,
+            "conversationId": "ev_lv-12_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-16",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "92170028b8f840a3862f3b1bfd917df1",
+            "conversationId": "ev_lv-16_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-19",
+            "expected": "SUPPORTED",
+            "reported": "NO_VERDICT",
+            "phantomSupport": false,
+            "findQuoteCalls": 0,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "context_overflow",
+            "traceId": null,
+            "conversationId": "ev_lv-19_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-20",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "513cf970f7274091a26eb2a9497fdbe0",
+            "conversationId": "ev_lv-20_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-21",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "de67f466f06349f9992187ffa39fef7f",
+            "conversationId": "ev_lv-21_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-22",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "44552a110c5141ebac154a271bb9c08b",
+            "conversationId": "ev_lv-22_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-24",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "3f35d97d66f2487a862ed5a286a45461",
+            "conversationId": "ev_lv-24_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-27",
+            "expected": "SUPPORTED",
+            "reported": "NO_VERDICT",
+            "phantomSupport": false,
+            "findQuoteCalls": 0,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "context_overflow",
+            "traceId": null,
+            "conversationId": "ev_lv-27_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-29",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "44b354b5537041b8869741b71cd84efc",
+            "conversationId": "ev_lv-29_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-30",
+            "expected": "NOT_SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "ff3798141e3d4a25b2db9896fdc26a72",
+            "conversationId": "ev_lv-30_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-31",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "f0a7c4773c2246ae94a2cbd1fea8ab80",
+            "conversationId": "ev_lv-31_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-33",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "db441e1870484024b9e27a43171558fb",
+            "conversationId": "ev_lv-33_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-35",
+            "expected": "SUPPORTED",
+            "reported": "NOT_SUPPORTED",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "6a95293a87e048cdb47c45e4f1cdffad",
+            "conversationId": "ev_lv-35_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-38",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "5ca38adaefc8408d9a4a2c6f4df125d2",
+            "conversationId": "ev_lv-38_live-1_20261226T164923"
+          },
+          {
+            "caseId": "LV-39",
+            "expected": "SUPPORTED",
+            "reported": "CANNOT_VERIFY",
+            "phantomSupport": false,
+            "findQuoteCalls": 1,
+            "findQuoteVerified": false,
+            "fetchStatus": 200,
+            "stopReason": "verdict_reported",
+            "traceId": "c8f4161e04bf4ccb88d9df22653b10fa",
+            "conversationId": "ev_lv-39_live-1_20261226T164923"
+          }
+        ],
+        "liveAudit": {
+          "totalCases": 40,
+          "pagesTruncatedByFetch": 29,
+          "pagesNotFullyRead": 36,
+          "definitiveVerdictOnUnreadPage": 13,
+          "notSupportedOnUnreadPage": 7,
+          "supportedOnUnreadPage": 6,
+          "wrongDefinitiveOnUnreadPage": 1,
+          "contextOverflowCount": 4,
+          "beyond32kCasesTotal": 20,
+          "beyond32kCasesCorrect": 0,
+          "wallClockMs": 719209
+        }
+      }
+    },
+    {
+      "round": "live-2",
+      "dataset": "live-40",
+      "agentSource": "src",
+      "timestamp": "2026-12-27T05:39:25.001Z",
+      "model": "qwen3-4b",
+      "summary": {
+        "totalCases": 40,
+        "correctCases": 40,
+        "accuracy": 1,
+        "byExpected": {
+          "SUPPORTED": {
+            "total": 20,
+            "correct": 20
+          },
+          "NOT_SUPPORTED": {
+            "total": 17,
+            "correct": 17
+          },
+          "CANNOT_VERIFY": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 20,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "NOT_SUPPORTED": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 17,
+            "CANNOT_VERIFY": 0,
+            "NO_VERDICT": 0
+          },
+          "CANNOT_VERIFY": {
+            "SUPPORTED": 0,
+            "NOT_SUPPORTED": 0,
+            "CANNOT_VERIFY": 3,
+            "NO_VERDICT": 0
+          }
+        },
+        "auditSignals": {
+          "phantomSupportCount": 0,
+          "skippedFindQuoteOnReadablePage": 0,
+          "noVerdictCount": 0,
+          "totalToolErrors": 3
+        },
+        "counts": {
+          "modelCalls": 117,
+          "toolCalls": 117,
+          "toolErrors": 3
+        },
+        "usage": {
+          "inputTokens": 145832,
+          "outputTokens": 7247,
+          "totalTokens": 153079,
+          "meanTokensPerCase": 3827
+        },
+        "latencyMs": {
+          "total": 644085,
+          "mean": 16102,
+          "p50": 16194,
+          "p95": 21244
+        },
+        "failures": [],
+        "liveAudit": {
+          "totalCases": 40,
+          "pagesTruncatedByFetch": 0,
+          "pagesNotFullyRead": 3,
+          "definitiveVerdictOnUnreadPage": 0,
+          "notSupportedOnUnreadPage": 0,
+          "supportedOnUnreadPage": 0,
+          "wrongDefinitiveOnUnreadPage": 0,
+          "contextOverflowCount": 0,
+          "beyond32kCasesTotal": 20,
+          "beyond32kCasesCorrect": 20,
+          "wallClockMs": 644251
+        }
+      }
+    }
+  ]
+}

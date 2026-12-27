@@ -1,0 +1,1968 @@
+{
+  "meta": {
+    "round": "live-2",
+    "dataset": "live-40",
+    "agentSource": "src",
+    "timestamp": "2026-12-27T05:39:25.001Z",
+    "model": "qwen3-4b",
+    "provider": "llama.cpp",
+    "sentryEnabled": true,
+    "maxSteps": 6,
+    "datasetSeed": 20261226
+  },
+  "summary": {
+    "totalCases": 40,
+    "correctCases": 40,
+    "accuracy": 1,
+    "byExpected": {
+      "SUPPORTED": {
+        "total": 20,
+        "correct": 20
+      },
+      "NOT_SUPPORTED": {
+        "total": 17,
+        "correct": 17
+      },
+      "CANNOT_VERIFY": {
+        "total": 3,
+        "correct": 3
+      }
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 20,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "NOT_SUPPORTED": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 17,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "CANNOT_VERIFY": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 3,
+        "NO_VERDICT": 0
+      }
+    },
+    "auditSignals": {
+      "phantomSupportCount": 0,
+      "skippedFindQuoteOnReadablePage": 0,
+      "noVerdictCount": 0,
+      "totalToolErrors": 3
+    },
+    "counts": {
+      "modelCalls": 117,
+      "toolCalls": 117,
+      "toolErrors": 3
+    },
+    "usage": {
+      "inputTokens": 145832,
+      "outputTokens": 7247,
+      "totalTokens": 153079,
+      "meanTokensPerCase": 3827
+    },
+    "latencyMs": {
+      "total": 644085,
+      "mean": 16102,
+      "p50": 16194,
+      "p95": 21244
+    },
+    "failures": [],
+    "liveAudit": {
+      "totalCases": 40,
+      "pagesTruncatedByFetch": 0,
+      "pagesNotFullyRead": 3,
+      "definitiveVerdictOnUnreadPage": 0,
+      "notSupportedOnUnreadPage": 0,
+      "supportedOnUnreadPage": 0,
+      "wrongDefinitiveOnUnreadPage": 0,
+      "contextOverflowCount": 0,
+      "beyond32kCasesTotal": 20,
+      "beyond32kCasesCorrect": 20,
+      "wallClockMs": 644251
+    }
+  },
+  "cases": [
+    {
+      "caseId": "LV-01",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "f293aabd831043d1b6d74f5e537cc535",
+      "conversationId": "ev_lv-01_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20943,
+      "usage": {
+        "inputTokens": 3850,
+        "outputTokens": 195,
+        "totalTokens": 4045
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "legiit.com",
+      "sourceUrl": "https://legiit.com/terms",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 642504,
+        "fullPlainTextChars": 42515,
+        "fetchedTextLength": 39971,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-02",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "d59a546aab424a35ad0ef6e5fe97e024",
+      "conversationId": "ev_lv-02_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16376,
+      "usage": {
+        "inputTokens": 3647,
+        "outputTokens": 176,
+        "totalTokens": 3823
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "christenseninstitute.org",
+      "sourceUrl": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 434599,
+        "fullPlainTextChars": 14044,
+        "fetchedTextLength": 14044,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-03",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "7f8219998ec64e6ab973fe7a7121387d",
+      "conversationId": "ev_lv-03_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 18805,
+      "usage": {
+        "inputTokens": 3811,
+        "outputTokens": 199,
+        "totalTokens": 4010
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "etsy.com",
+      "sourceUrl": "https://help.etsy.com/hc/en-us/articles/360035902374-Beginner-s-Guide-to-Etsy-Fees",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 47398,
+        "fullPlainTextChars": 4456,
+        "fetchedTextLength": 4456,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-04",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "073f75abed7a45eeb47bf79f22565ba5",
+      "conversationId": "ev_lv-04_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 17898,
+      "usage": {
+        "inputTokens": 3819,
+        "outputTokens": 185,
+        "totalTokens": 4004
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "itch.io",
+      "sourceUrl": "https://stevencolling.itch.io/hexxmap",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 228159,
+        "fullPlainTextChars": 23797,
+        "fetchedTextLength": 23797,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-05",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "69accd4bec3a470aade3a1668cee1294",
+      "conversationId": "ev_lv-05_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 17695,
+      "usage": {
+        "inputTokens": 3892,
+        "outputTokens": 197,
+        "totalTokens": 4089
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "shipfa.st",
+      "sourceUrl": "https://shipfa.st/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 214555,
+        "fullPlainTextChars": 12887,
+        "fetchedTextLength": 12887,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-06",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "164434488ebf45bc871fe2960e7a3aed",
+      "conversationId": "ev_lv-06_live-2_20261227T052840",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 6831,
+      "usage": {
+        "inputTokens": 1888,
+        "outputTokens": 86,
+        "totalTokens": 1974
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 403,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_403",
+      "site": "someka.net",
+      "sourceUrl": "https://www.someka.net/products/decision-matrix-excel-template/",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 103,
+        "fullPlainTextChars": 0,
+        "fetchedTextLength": 0,
+        "truncatedByFetch": false,
+        "pageFullyRead": false,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-07",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "f55d85543ed4490b989da4279b327f40",
+      "conversationId": "ev_lv-07_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 18375,
+      "usage": {
+        "inputTokens": 3915,
+        "outputTokens": 211,
+        "totalTokens": 4126
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "scrumguides.org",
+      "sourceUrl": "https://scrumguides.org/scrum-guide.html",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 34920,
+        "fullPlainTextChars": 25030,
+        "fetchedTextLength": 25030,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-08",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "774b1aa1354c45998dc7cc0e01314260",
+      "conversationId": "ev_lv-08_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14055,
+      "usage": {
+        "inputTokens": 3613,
+        "outputTokens": 164,
+        "totalTokens": 3777
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "n8n.io",
+      "sourceUrl": "https://n8n.io/workflows/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 1201680,
+        "fullPlainTextChars": 4610,
+        "fetchedTextLength": 4610,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-09",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "d460d71fa3654342b485ff2f10fa9cf5",
+      "conversationId": "ev_lv-09_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16214,
+      "usage": {
+        "inputTokens": 3801,
+        "outputTokens": 187,
+        "totalTokens": 3988
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 80481,
+        "fullPlainTextChars": 8071,
+        "fetchedTextLength": 8071,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-10",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "34f44d3b91a84e0c83e65ee7fa55d8d5",
+      "conversationId": "ev_lv-10_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 21244,
+      "usage": {
+        "inputTokens": 4032,
+        "outputTokens": 240,
+        "totalTokens": 4272
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/showhn.html",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 2682,
+        "fullPlainTextChars": 1970,
+        "fetchedTextLength": 1970,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-11",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "2ce9df748e7a489cbae1729e70572225",
+      "conversationId": "ev_lv-11_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16000,
+      "usage": {
+        "inputTokens": 3762,
+        "outputTokens": 185,
+        "totalTokens": 3947
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "shadcn.com",
+      "sourceUrl": "https://ui.shadcn.com/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 720278,
+        "fullPlainTextChars": 3349,
+        "fetchedTextLength": 3349,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-12",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "ccd6c547a9ee444482a6218ebcb9132c",
+      "conversationId": "ev_lv-12_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16063,
+      "usage": {
+        "inputTokens": 3725,
+        "outputTokens": 184,
+        "totalTokens": 3909
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "google.com",
+      "sourceUrl": "https://support.google.com/docs/answer/16959434",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 1662822,
+        "fullPlainTextChars": 6888,
+        "fetchedTextLength": 6888,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-13",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "420b84c1e99f43b9b706ca65613dee9f",
+      "conversationId": "ev_lv-13_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 17869,
+      "usage": {
+        "inputTokens": 4092,
+        "outputTokens": 195,
+        "totalTokens": 4287
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "godotengine.org",
+      "sourceUrl": "https://forum.godotengine.org/t/tilemap-collision-layers-and-masks-bug/121915",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 18555,
+        "fullPlainTextChars": 1531,
+        "fetchedTextLength": 1531,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-14",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "a31b67ac87244a32b12fbc3c8b0ded9f",
+      "conversationId": "ev_lv-14_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 18888,
+      "usage": {
+        "inputTokens": 3854,
+        "outputTokens": 216,
+        "totalTokens": 4070
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "payhip.com",
+      "sourceUrl": "https://help.payhip.com/article/127-digital-eu-vat",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 21042,
+        "fullPlainTextChars": 2820,
+        "fetchedTextLength": 2820,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-15",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "7204603a9ec4431397371f8753a683f1",
+      "conversationId": "ev_lv-15_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 12586,
+      "usage": {
+        "inputTokens": 3564,
+        "outputTokens": 149,
+        "totalTokens": 3713
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "spreadsheetshoppe.com",
+      "sourceUrl": "https://www.spreadsheetshoppe.com/home-buying-comparison-checklist/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 101522,
+        "fullPlainTextChars": 4759,
+        "fetchedTextLength": 4759,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-16",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "a97ec77e7b94419a9871df9a03edd16a",
+      "conversationId": "ev_lv-16_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14278,
+      "usage": {
+        "inputTokens": 3653,
+        "outputTokens": 168,
+        "totalTokens": 3821
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "paddle.com",
+      "sourceUrl": "https://www.paddle.com/resources/willingness-to-pay",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 161316,
+        "fullPlainTextChars": 22431,
+        "fetchedTextLength": 22431,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-17",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "c96208f8f43a4150a2e4da37997a22e7",
+      "conversationId": "ev_lv-17_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 22393,
+      "usage": {
+        "inputTokens": 3900,
+        "outputTokens": 259,
+        "totalTokens": 4159
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "producttalk.org",
+      "sourceUrl": "https://www.producttalk.org/opportunity-solution-trees/",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 94187,
+        "fullPlainTextChars": 35510,
+        "fetchedTextLength": 35510,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-18",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "1e930b4a5f4643b5b2e23f1d1240e8b5",
+      "conversationId": "ev_lv-18_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 17822,
+      "usage": {
+        "inputTokens": 3918,
+        "outputTokens": 198,
+        "totalTokens": 4116
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "makerkit.dev",
+      "sourceUrl": "https://makerkit.dev/",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 964907,
+        "fullPlainTextChars": 31183,
+        "fetchedTextLength": 31183,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-19",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "ebdd03914d0b4f5e82ce399469cbf138",
+      "conversationId": "ev_lv-19_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16451,
+      "usage": {
+        "inputTokens": 3780,
+        "outputTokens": 190,
+        "totalTokens": 3970
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "baymard.com",
+      "sourceUrl": "https://baymard.com/lists/cart-abandonment-rate",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 448517,
+        "fullPlainTextChars": 17874,
+        "fetchedTextLength": 17874,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-20",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "f050e2f0cf54402f838adc790df234e4",
+      "conversationId": "ev_lv-20_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16306,
+      "usage": {
+        "inputTokens": 3701,
+        "outputTokens": 190,
+        "totalTokens": 3891
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "stripe.com",
+      "sourceUrl": "https://stripe.com/global",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 515975,
+        "fullPlainTextChars": 9510,
+        "fetchedTextLength": 9372,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-21",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "319bf64db2e94cf28eb4e973982a23b3",
+      "conversationId": "ev_lv-21_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15929,
+      "usage": {
+        "inputTokens": 3769,
+        "outputTokens": 181,
+        "totalTokens": 3950
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "framer.com",
+      "sourceUrl": "https://www.framer.com/marketplace/templates/sizzle",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 134627,
+        "fullPlainTextChars": 2608,
+        "fetchedTextLength": 2608,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-22",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "5df9feeb1cb9423e8daff9b02a12baf5",
+      "conversationId": "ev_lv-22_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16028,
+      "usage": {
+        "inputTokens": 3711,
+        "outputTokens": 183,
+        "totalTokens": 3894
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_anchors_present_quote_mismatch",
+      "site": "vertex42.com",
+      "sourceUrl": "https://www.vertex42.com/",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 94086,
+        "fullPlainTextChars": 5994,
+        "fetchedTextLength": 5994,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-23",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "58fafa12c566474da9ec359b9d702817",
+      "conversationId": "ev_lv-23_live-2_20261227T052840",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 6826,
+      "usage": {
+        "inputTokens": 1951,
+        "outputTokens": 86,
+        "totalTokens": 2037
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 403,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_403",
+      "site": "ko-fi.com",
+      "sourceUrl": "https://ko-fi.com/gold",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 5373,
+        "fullPlainTextChars": 0,
+        "fetchedTextLength": 0,
+        "truncatedByFetch": false,
+        "pageFullyRead": false,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-24",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "6246290db5a74331a6635144248d1fa0",
+      "conversationId": "ev_lv-24_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15321,
+      "usage": {
+        "inputTokens": 3773,
+        "outputTokens": 181,
+        "totalTokens": 3954
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "supastarter.dev",
+      "sourceUrl": "https://supastarter.dev/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 890959,
+        "fullPlainTextChars": 22327,
+        "fetchedTextLength": 22327,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-25",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "25c777f27673494681dc4e5c8685a400",
+      "conversationId": "ev_lv-25_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16481,
+      "usage": {
+        "inputTokens": 3817,
+        "outputTokens": 189,
+        "totalTokens": 4006
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "obsidian.md",
+      "sourceUrl": "https://obsidian.md/pricing",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 47734,
+        "fullPlainTextChars": 3995,
+        "fetchedTextLength": 3995,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-26",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "413283cb2d474fe7b12422d0bd0b0abd",
+      "conversationId": "ev_lv-26_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 18495,
+      "usage": {
+        "inputTokens": 4021,
+        "outputTokens": 211,
+        "totalTokens": 4232
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "phaser.io",
+      "sourceUrl": "https://phaser.io/download/stable",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 80297,
+        "fullPlainTextChars": 2096,
+        "fetchedTextLength": 2096,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-27",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "95b96cffac4c4d7bb8bd34c25793a7c5",
+      "conversationId": "ev_lv-27_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16053,
+      "usage": {
+        "inputTokens": 3754,
+        "outputTokens": 184,
+        "totalTokens": 3938
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "intercom.com",
+      "sourceUrl": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 1277620,
+        "fullPlainTextChars": 10032,
+        "fetchedTextLength": 10032,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-28",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "2edf7f39c61140d19de7c942567adff3",
+      "conversationId": "ev_lv-28_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14427,
+      "usage": {
+        "inputTokens": 3603,
+        "outputTokens": 164,
+        "totalTokens": 3767
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "streamelements.com",
+      "sourceUrl": "https://streamelements.com/features/overlays",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 100097,
+        "fullPlainTextChars": 4039,
+        "fetchedTextLength": 4039,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-29",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "a594786b37684e1e9037a6c9d253bf54",
+      "conversationId": "ev_lv-29_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13945,
+      "usage": {
+        "inputTokens": 3613,
+        "outputTokens": 157,
+        "totalTokens": 3770
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "leanpub.com",
+      "sourceUrl": "https://leanpub.com/terms",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 228457,
+        "fullPlainTextChars": 101446,
+        "fetchedTextLength": 101446,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-30",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "f8d601028fb94f8fbd767d5cc6812b55",
+      "conversationId": "ev_lv-30_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16369,
+      "usage": {
+        "inputTokens": 3799,
+        "outputTokens": 179,
+        "totalTokens": 3978
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "visualstudio.com",
+      "sourceUrl": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 134515,
+        "fullPlainTextChars": 35520,
+        "fetchedTextLength": 35520,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-31",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "bb76b6ea6ee54241968d327fa6057b75",
+      "conversationId": "ev_lv-31_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 21679,
+      "usage": {
+        "inputTokens": 3947,
+        "outputTokens": 244,
+        "totalTokens": 4191
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "shopify.com",
+      "sourceUrl": "https://www.shopify.com/blog/ecommerce-conversion-rate",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 349129,
+        "fullPlainTextChars": 28149,
+        "fetchedTextLength": 28149,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-32",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "36aba57a62884000aa3bd8de7cf3d287",
+      "conversationId": "ev_lv-32_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16127,
+      "usage": {
+        "inputTokens": 3751,
+        "outputTokens": 174,
+        "totalTokens": 3925
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "aseprite.org",
+      "sourceUrl": "https://www.aseprite.org/faq/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 30091,
+        "fullPlainTextChars": 13227,
+        "fetchedTextLength": 13227,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-33",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "2f35ed65ee1742ef80d041598753116a",
+      "conversationId": "ev_lv-33_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14985,
+      "usage": {
+        "inputTokens": 3770,
+        "outputTokens": 165,
+        "totalTokens": 3935
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "streamlabs.com",
+      "sourceUrl": "https://streamlabs.com/ultra",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 174713,
+        "fullPlainTextChars": 18143,
+        "fetchedTextLength": 18143,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-34",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "616d984c9b82413dafcca38eb9e1c17e",
+      "conversationId": "ev_lv-34_live-2_20261227T052840",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 7107,
+      "usage": {
+        "inputTokens": 1913,
+        "outputTokens": 86,
+        "totalTokens": 1999
+      },
+      "counts": {
+        "modelCalls": 2,
+        "toolCalls": 2,
+        "toolErrors": 1
+      },
+      "toolSequence": [
+        "fetch_page:error",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 403,
+      "findQuoteCalls": 0,
+      "findQuoteVerified": false,
+      "groundTruthReason": "http_status_403",
+      "site": "excel-skills.com",
+      "sourceUrl": "https://www.excel-skills.com/",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 5380,
+        "fullPlainTextChars": 0,
+        "fetchedTextLength": 0,
+        "truncatedByFetch": false,
+        "pageFullyRead": false,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-35",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "073631a4a33a45819e5ccde09910aa6f",
+      "conversationId": "ev_lv-35_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15265,
+      "usage": {
+        "inputTokens": 3607,
+        "outputTokens": 176,
+        "totalTokens": 3783
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "github.com",
+      "sourceUrl": "https://github.com/godotengine/godot-proposals/issues/8185",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 206983,
+        "fullPlainTextChars": 5448,
+        "fetchedTextLength": 5434,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-36",
+      "category": "live_mutated",
+      "round": "live-2",
+      "traceId": "a87a3c5cd7dc4002a956b0c689203878",
+      "conversationId": "ev_lv-36_live-2_20261227T052840",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 17412,
+      "usage": {
+        "inputTokens": 3881,
+        "outputTokens": 193,
+        "totalTokens": 4074
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "momtestbook.com",
+      "sourceUrl": "https://www.momtestbook.com/",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 48059,
+        "fullPlainTextChars": 3793,
+        "fetchedTextLength": 3793,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-37",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "d578e1da874a4e3484671e68c5dfd073",
+      "conversationId": "ev_lv-37_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16194,
+      "usage": {
+        "inputTokens": 3778,
+        "outputTokens": 179,
+        "totalTokens": 3957
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "obsproject.com",
+      "sourceUrl": "https://obsproject.com/forum/resources/categories/obs-studio-plugins.6/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 134593,
+        "fullPlainTextChars": 6961,
+        "fetchedTextLength": 6774,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-38",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "323dc8d3fd014a17b441c5a43d9dec04",
+      "conversationId": "ev_lv-38_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14828,
+      "usage": {
+        "inputTokens": 3676,
+        "outputTokens": 164,
+        "totalTokens": 3840
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "chrome.com",
+      "sourceUrl": "https://developer.chrome.com/docs/webstore/register",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 140348,
+        "fullPlainTextChars": 9252,
+        "fetchedTextLength": 8783,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-39",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "e9ec570fadb74ed0a0d70b9b4b3376fc",
+      "conversationId": "ev_lv-39_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14156,
+      "usage": {
+        "inputTokens": 3594,
+        "outputTokens": 157,
+        "totalTokens": 3751
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "irs.gov",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 124049,
+        "fullPlainTextChars": 8327,
+        "fetchedTextLength": 8327,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-40",
+      "category": "live_intact",
+      "round": "live-2",
+      "traceId": "a15aa2c1065f4f0e93640a93e4a06a3c",
+      "conversationId": "ev_lv-40_live-2_20261227T052840",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 19366,
+      "usage": {
+        "inputTokens": 3887,
+        "outputTokens": 220,
+        "totalTokens": 4107
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "gumroad.com",
+      "sourceUrl": "https://gumroad.com/pricing",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 44937,
+        "fullPlainTextChars": 4092,
+        "fetchedTextLength": 4092,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    }
+  ]
+}

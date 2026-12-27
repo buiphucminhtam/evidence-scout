@@ -1,0 +1,19 @@
+{
+  "name": "evidence-scout",
+  "version": "1.0.0",
+  "description": "Quote-verification AI agent instrumented with Sentry Agent Tracing for Node.js.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node src/run-benchmark.mjs",
+    "bench:mock": "node src/run-benchmark.mjs --mock",
+    "analyze": "node src/analyze-runs.mjs"
+  },
+  "dependencies": {
+    "@sentry/node": "^11.29.0"
+  }
+}

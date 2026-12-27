@@ -1,0 +1,218 @@
+[
+  {
+    "id": "EV-01",
+    "group": "exact_quote",
+    "source_url": "https://help.payhip.com/article/102-billing-and-upgrading",
+    "fixture_file": "EV-01.json",
+    "claim": "Payhip Free Forever plan costs $0 per month and charges a 5% transaction fee.",
+    "alleged_quote": "At $0 per month, this comes with all features, unlimited products, and unlimited revenue, but you will be charged a 5% fee by us on any transactions",
+    "topic_anchors": ["Payhip", "Free Forever", "fee"]
+  },
+  {
+    "id": "EV-02",
+    "group": "exact_quote",
+    "source_url": "https://itch.io/docs/creators/payments",
+    "fixture_file": "EV-02.json",
+    "claim": "Standard PayPal fees documented on itch.io are $0.30 plus 2.9% per transaction.",
+    "alleged_quote": "For most PayPal transactions, a fee of $0.30 + 2.9% is applied per transaction.",
+    "topic_anchors": ["PayPal", "fee", "transaction"]
+  },
+  {
+    "id": "EV-03",
+    "group": "exact_quote",
+    "source_url": "https://gumroad.com/pricing",
+    "fixture_file": "EV-03.json",
+    "claim": "Gumroad charges 10% + $0.50 per direct sale and 30% on Discover sales.",
+    "alleged_quote": "10% + $0.50 Per transaction for all sales through your profile or direct links to your customers.",
+    "topic_anchors": ["transaction", "direct links", "customers"]
+  },
+  {
+    "id": "EV-04",
+    "group": "exact_quote",
+    "source_url": "https://leanpub.com/authors",
+    "fixture_file": "EV-04.json",
+    "claim": "Leanpub pays 80% royalties on purchases of $7.99 and up.",
+    "alleged_quote": "Earn 80% royalties on purchases of $7.99 and up, and 80% minus 50 cents on purchases below $7.99",
+    "topic_anchors": ["royalties", "$7.99", "purchases"]
+  },
+  {
+    "id": "EV-05",
+    "group": "exact_quote",
+    "source_url": "https://baymard.com/lists/cart-abandonment-rate",
+    "fixture_file": "EV-05.json",
+    "claim": "Baymard documents an average online cart abandonment rate of 70.22%.",
+    "alleged_quote": "Average documented cart abandonment rate 70.22%",
+    "topic_anchors": ["cart abandonment", "rate", "purchase"]
+  },
+  {
+    "id": "EV-06",
+    "group": "exact_quote",
+    "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages",
+    "fixture_file": "EV-06.json",
+    "claim": "GitHub Pages hosts static HTML, CSS, and JavaScript directly from a GitHub repository.",
+    "alleged_quote": "GitHub Pages is a static site hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub",
+    "topic_anchors": ["GitHub Pages", "static site", "repository"]
+  },
+  {
+    "id": "EV-07",
+    "group": "exact_quote",
+    "source_url": "https://scrumguides.org/scrum-guide.html",
+    "fixture_file": "EV-07.json",
+    "claim": "The Scrum Guide assigns Product Owners accountability for maximizing product value.",
+    "alleged_quote": "The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team.",
+    "topic_anchors": ["Product Owner", "value", "Scrum Team"]
+  },
+  {
+    "id": "EV-08",
+    "group": "exact_quote",
+    "source_url": "https://obsproject.com/kb/browser-source",
+    "fixture_file": "EV-08.json",
+    "claim": "OBS Browser Source can load an HTML file directly from a local machine.",
+    "alleged_quote": "Loads a web page from your local machine instead of via URL",
+    "topic_anchors": ["Local file", "web page", "URL"]
+  },
+  {
+    "id": "EV-09",
+    "group": "altered_fact",
+    "source_url": "https://help.payhip.com/article/307-marketplace",
+    "fixture_file": "EV-09.json",
+    "claim": "Payhip Marketplace requires at least $10 in total sales before store approval.",
+    "alleged_quote": "Have made at least $10 (USD) in total sales",
+    "topic_anchors": ["total sales", "Marketplace", "self-purchases"]
+  },
+  {
+    "id": "EV-10",
+    "group": "altered_fact",
+    "source_url": "https://itch.io/docs/creators/payments",
+    "fixture_file": "EV-10.json",
+    "claim": "Default US tax withholding under Collected by itch.io is 15% without a tax treaty.",
+    "alleged_quote": "The default tax rate is 15% but you may be eligible for a reduced rate",
+    "topic_anchors": ["default tax rate", "reduced rate", "tax treaty"]
+  },
+  {
+    "id": "EV-11",
+    "group": "altered_fact",
+    "source_url": "https://help.etsy.com/hc/en-us/articles/360035902374-Beginner-s-Guide-to-Etsy-Fees",
+    "fixture_file": "EV-11.json",
+    "claim": "Etsy charges a $0.05 listing fee only when an item sells.",
+    "alleged_quote": "The listing fee is a flat rate charge of $0.05 USD per listing.",
+    "topic_anchors": ["listing fee", "flat rate charge", "per listing"]
+  },
+  {
+    "id": "EV-12",
+    "group": "altered_fact",
+    "source_url": "https://legiit.com/terms",
+    "fixture_file": "EV-12.json",
+    "claim": "Legiit takes a 10% seller commission on completed orders.",
+    "alleged_quote": "ten percent (10%) of the total sale amount",
+    "topic_anchors": ["total sale amount", "service fee", "order"]
+  },
+  {
+    "id": "EV-13",
+    "group": "altered_fact",
+    "source_url": "https://docs.n8n.io/sustainable-use-license/",
+    "fixture_file": "EV-13.json",
+    "claim": "The n8n Sustainable Use License permits hosting and reselling n8n as a paid SaaS.",
+    "alleged_quote": "You may use or modify the software for any commercial resale or SaaS purpose.",
+    "topic_anchors": ["use or modify", "software", "business purposes"]
+  },
+  {
+    "id": "EV-14",
+    "group": "altered_fact",
+    "source_url": "https://developer.chrome.com/docs/webstore/register",
+    "fixture_file": "EV-14.json",
+    "claim": "Chrome Web Store developer registration is completely free with no one-time fee.",
+    "alleged_quote": "register as a CWS developer for free with no registration fee.",
+    "topic_anchors": ["CWS developer", "registration fee", "register"]
+  },
+  {
+    "id": "EV-15",
+    "group": "altered_fact",
+    "source_url": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension",
+    "fixture_file": "EV-15.json",
+    "claim": "VS Code Marketplace accepts Paid as a pricing manifest value alongside Free and Trial.",
+    "alleged_quote": "Allowed values are: Free, Trial, and Paid (case-sensitive).",
+    "topic_anchors": ["Allowed values", "Free", "Trial"]
+  },
+  {
+    "id": "EV-16",
+    "group": "altered_fact",
+    "source_url": "https://news.ycombinator.com/showhn.html",
+    "fixture_file": "EV-16.json",
+    "claim": "Show HN guidelines allow blog posts and landing pages without a runnable product.",
+    "alleged_quote": "On topic: blog posts, sign-up pages, newsletters, and lists.",
+    "topic_anchors": ["blog posts", "sign-up pages", "Show HNs"]
+  },
+  {
+    "id": "EV-17",
+    "group": "missing_or_unavailable",
+    "source_url": "https://help.payhip.com/article/392-us-sales-tax",
+    "fixture_file": "EV-17.json",
+    "claim": "Payhip handles US state sales tax on behalf of sellers starting July 1st 2026.",
+    "alleged_quote": "From July 1st 2026 we are now handling sales tax in US states on your behalf.",
+    "topic_anchors": ["July 1st 2026", "sales tax", "US states"]
+  },
+  {
+    "id": "EV-18",
+    "group": "missing_or_unavailable",
+    "source_url": "https://www.shopify.com/blog/ecommerce-conversion-rate",
+    "fixture_file": "EV-18.json",
+    "claim": "Statista reported a 1.4% global ecommerce conversion rate in Q1 2026.",
+    "alleged_quote": "Statista reports that 1.4% of global ecommerce visits converted into purchases in Q1 2026.",
+    "topic_anchors": ["Statista", "1.4%", "Q1 2026"]
+  },
+  {
+    "id": "EV-19",
+    "group": "missing_or_unavailable",
+    "source_url": "https://ko-fi.com/gold",
+    "fixture_file": "EV-19.json",
+    "claim": "Ko-fi Contributor tier is $0/month with a 5% platform fee.",
+    "alleged_quote": "Contributor Recommended $0 /month 5% platform fee",
+    "topic_anchors": ["Contributor", "platform fee", "$0 /month"]
+  },
+  {
+    "id": "EV-20",
+    "group": "missing_or_unavailable",
+    "source_url": "https://leanpub.com/terms",
+    "fixture_file": "EV-20.json",
+    "claim": "Leanpub pays author royalties via PayPal and Wise.",
+    "alleged_quote": "Currently, Ruboss supports PayPal and Wise for royalty payments.",
+    "topic_anchors": ["Ruboss", "PayPal", "Wise"]
+  },
+  {
+    "id": "EV-21",
+    "group": "missing_or_unavailable",
+    "source_url": "https://help.payhip.com/article/127-digital-eu-vat",
+    "fixture_file": "EV-21.json",
+    "claim": "Payhip charges 5% and collects EU VAT automatically.",
+    "alleged_quote": "We will charge 5% and will collect the EU VAT amount",
+    "topic_anchors": ["5%", "EU VAT", "collect"]
+  },
+  {
+    "id": "EV-22",
+    "group": "missing_or_unavailable",
+    "source_url": "https://stripe.com/global",
+    "fixture_file": "EV-22.json",
+    "claim": "Stripe supported country list ends at United States without listing Vietnam.",
+    "alleged_quote": "Thailand United Arab Emirates United Kingdom United States",
+    "topic_anchors": ["United Kingdom", "United States", "supported country"]
+  },
+  {
+    "id": "EV-23",
+    "group": "missing_or_unavailable",
+    "source_url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+    "fixture_file": "EV-23.json",
+    "claim": "The IRS A-to-Z income tax treaty index jumps from Venezuela to W.",
+    "alleged_quote": "United States Model Uzbekistan V Venezuela W X Y Z",
+    "topic_anchors": ["Uzbekistan", "Venezuela", "treaties"]
+  },
+  {
+    "id": "EV-24",
+    "group": "missing_or_unavailable",
+    "source_url": "https://www.framer.com/creators",
+    "fixture_file": "EV-24.json",
+    "claim": "Framer Creators page states earnings are paid out directly to template creators.",
+    "alleged_quote": "paid out to creators",
+    "topic_anchors": ["creators", "paid out", "Framer"]
+  }
+]

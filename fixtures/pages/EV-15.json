@@ -1,0 +1,6 @@
+{
+  "id": "EV-15",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "html": "<article><h1>Publishing Extensions</h1><p>The pricing property labels your extension in Marketplace listings. Allowed values are: Free and Trial (case-sensitive).</p></article>"
+}
