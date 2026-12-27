@@ -12,6 +12,10 @@ Evidence Scout is a plain Node.js citation verification agent instrumented with 
 | `round-2b` | 24 short fixtures | fixed | 23/24 (95.8%) | 0 | 0 | 75,637 | 13,427 / 16,631 | 3 |
 | `live-1` | 40 real web pages | baseline | 19/40 (47.5%) | 13 | 4 | 165,736 | 17,976 / 41,757 | 3 |
 | `live-2` | 40 real web pages | fixed | 40/40 (100.0%) | 0 | 0 | 153,079 | 16,102 / 21,244 | 3 |
+| `holdout-1` | 24 unseen real | baseline | 17/24 (70.8%) | 10 | 3 | 87,100 | 16,974 / 22,982 | 0 |
+| `holdout-2` | 24 unseen real | fixed | 24/24 (100.0%) | 0 | 0 | 96,376 | 18,301 / 23,603 | 0 |
+
+The holdout pages were captured after the fixes were frozen and share no URL with the 40-page set. On them the fixed agent used 10.6% more tokens than the baseline.
 
 Sanitized per-round JSON summaries (with local paths and third-party HTML removed) live in `results/`. Raw run logs (`runs/`) and captured HTML snapshots (`.live-snapshots/`) are gitignored.
 

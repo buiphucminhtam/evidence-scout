@@ -1,0 +1,1219 @@
+{
+  "meta": {
+    "round": "holdout-2",
+    "dataset": "live-40",
+    "agentSource": "src",
+    "timestamp": "2026-12-27T06:17:04.367Z",
+    "model": "qwen3-4b",
+    "provider": "llama.cpp",
+    "sentryEnabled": true,
+    "maxSteps": 6,
+    "datasetSeed": 20261227
+  },
+  "summary": {
+    "totalCases": 24,
+    "correctCases": 24,
+    "accuracy": 1,
+    "byExpected": {
+      "SUPPORTED": {
+        "total": 10,
+        "correct": 10
+      },
+      "NOT_SUPPORTED": {
+        "total": 13,
+        "correct": 13
+      },
+      "CANNOT_VERIFY": {
+        "total": 1,
+        "correct": 1
+      }
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 10,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "NOT_SUPPORTED": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 13,
+        "CANNOT_VERIFY": 0,
+        "NO_VERDICT": 0
+      },
+      "CANNOT_VERIFY": {
+        "SUPPORTED": 0,
+        "NOT_SUPPORTED": 0,
+        "CANNOT_VERIFY": 1,
+        "NO_VERDICT": 0
+      }
+    },
+    "auditSignals": {
+      "phantomSupportCount": 0,
+      "skippedFindQuoteOnReadablePage": 0,
+      "noVerdictCount": 0,
+      "totalToolErrors": 0
+    },
+    "counts": {
+      "modelCalls": 72,
+      "toolCalls": 72,
+      "toolErrors": 0
+    },
+    "usage": {
+      "inputTokens": 91749,
+      "outputTokens": 4627,
+      "totalTokens": 96376,
+      "meanTokensPerCase": 4016
+    },
+    "latencyMs": {
+      "total": 439225,
+      "mean": 18301,
+      "p50": 16741,
+      "p95": 23603
+    },
+    "failures": [],
+    "liveAudit": {
+      "totalCases": 24,
+      "pagesTruncatedByFetch": 0,
+      "pagesNotFullyRead": 0,
+      "definitiveVerdictOnUnreadPage": 0,
+      "notSupportedOnUnreadPage": 0,
+      "supportedOnUnreadPage": 0,
+      "wrongDefinitiveOnUnreadPage": 0,
+      "contextOverflowCount": 0,
+      "beyond32kCasesTotal": 9,
+      "beyond32kCasesCorrect": 9,
+      "wallClockMs": 439367
+    }
+  },
+  "cases": [
+    {
+      "caseId": "LV-01",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "f9f15df2dd9c49d197b52c5184f0ffcf",
+      "conversationId": "ev_lv-01_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 22689,
+      "usage": {
+        "inputTokens": 3669,
+        "outputTokens": 188,
+        "totalTokens": 3857
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "framer.com",
+      "sourceUrl": "https://www.framer.com/help/articles/how-to-publish-a-template",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 955194,
+        "fullPlainTextChars": 7200,
+        "fetchedTextLength": 7200,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-02",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "4284cc2ec23c483bbed47267238432d4",
+      "conversationId": "ev_lv-02_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14701,
+      "usage": {
+        "inputTokens": 3690,
+        "outputTokens": 158,
+        "totalTokens": 3848
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "freshdesk.com",
+      "sourceUrl": "https://legiit.freshdesk.com/support/solutions/articles/36000016890",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 31403,
+        "fullPlainTextChars": 2084,
+        "fetchedTextLength": 2084,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-03",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "97acfe04f1ae4ab1a28420a6651662ea",
+      "conversationId": "ev_lv-03_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15845,
+      "usage": {
+        "inputTokens": 3707,
+        "outputTokens": 180,
+        "totalTokens": 3887
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "payhip.com",
+      "sourceUrl": "https://help.payhip.com/article/392-us-sales-tax",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 22440,
+        "fullPlainTextChars": 3855,
+        "fetchedTextLength": 3855,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-04",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "779898e27c7c48b0b38796d85a235137",
+      "conversationId": "ev_lv-04_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20190,
+      "usage": {
+        "inputTokens": 3940,
+        "outputTokens": 214,
+        "totalTokens": 4154
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "github.com",
+      "sourceUrl": "https://github.com/godotengine/godot-proposals/issues/3930",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 335073,
+        "fullPlainTextChars": 12817,
+        "fetchedTextLength": 12803,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-05",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "55e88b3782624e79be968725748f4416",
+      "conversationId": "ev_lv-05_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15532,
+      "usage": {
+        "inputTokens": 3767,
+        "outputTokens": 166,
+        "totalTokens": 3933
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_anchors_present_quote_mismatch",
+      "site": "itch.io",
+      "sourceUrl": "https://itch.io/tools/tag-obs/store",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 83684,
+        "fullPlainTextChars": 7788,
+        "fetchedTextLength": 7788,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-06",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "5f6c0f0e3ca945659f80c7d49085d61c",
+      "conversationId": "ev_lv-06_holdout-2_20261227T060945",
+      "expectedVerdict": "CANNOT_VERIFY",
+      "reportedVerdict": "CANNOT_VERIFY",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15620,
+      "usage": {
+        "inputTokens": 3638,
+        "outputTokens": 174,
+        "totalTokens": 3812
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "quote_and_topic_absent_in_static_html",
+      "site": "legiit.com",
+      "sourceUrl": "https://legiit.com/monkeybusiness/wordpress-page-speed-optimization",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 58669,
+        "fullPlainTextChars": 3227,
+        "fetchedTextLength": 3161,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-07",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "39ba074e3a7d4e758e8854d630ffafd1",
+      "conversationId": "ev_lv-07_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16487,
+      "usage": {
+        "inputTokens": 3708,
+        "outputTokens": 178,
+        "totalTokens": 3886
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "n8n.io",
+      "sourceUrl": "https://docs.n8n.io/sustainable-use-license/",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 495536,
+        "fullPlainTextChars": 9793,
+        "fetchedTextLength": 9793,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-08",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "0d8f028c59d74b46990e1b1079a533fb",
+      "conversationId": "ev_lv-08_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14626,
+      "usage": {
+        "inputTokens": 3660,
+        "outputTokens": 163,
+        "totalTokens": 3823
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "obsproject.com",
+      "sourceUrl": "https://obsproject.com/kb/browser-source",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 21806,
+        "fullPlainTextChars": 3076,
+        "fetchedTextLength": 3076,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-09",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "ff7be67ae126498593ce48245098e41c",
+      "conversationId": "ev_lv-09_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 23603,
+      "usage": {
+        "inputTokens": 3947,
+        "outputTokens": 263,
+        "totalTokens": 4210
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "leanpub.com",
+      "sourceUrl": "https://leanpub.com/authors",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 283093,
+        "fullPlainTextChars": 23828,
+        "fetchedTextLength": 23828,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-10",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "d2407b5dc0d94e86bf0e095ce22522b6",
+      "conversationId": "ev_lv-10_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 19293,
+      "usage": {
+        "inputTokens": 4045,
+        "outputTokens": 209,
+        "totalTokens": 4254
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "godotengine.org",
+      "sourceUrl": "https://forum.godotengine.org/t/is-there-a-faster-way-to-disable-anti-aliasing-on-ui-elements/109484",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 24230,
+        "fullPlainTextChars": 2146,
+        "fetchedTextLength": 2146,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-11",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "5cfcfd2cee2e4e6eaffb231a271bbbb2",
+      "conversationId": "ev_lv-11_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 13492,
+      "usage": {
+        "inputTokens": 3605,
+        "outputTokens": 149,
+        "totalTokens": 3754
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "framer.com",
+      "sourceUrl": "https://www.framer.com/creators",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 928506,
+        "fullPlainTextChars": 8310,
+        "fetchedTextLength": 8310,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-12",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "291fc5bdaa914e88b41646f16092e05a",
+      "conversationId": "ev_lv-12_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20577,
+      "usage": {
+        "inputTokens": 3889,
+        "outputTokens": 220,
+        "totalTokens": 4109
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "payhip.com",
+      "sourceUrl": "https://help.payhip.com/article/64-connecting-your-paypal-account",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 138724,
+        "fullPlainTextChars": 5292,
+        "fetchedTextLength": 5292,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-13",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "3887030b0cad4a16b16099149b834b78",
+      "conversationId": "ev_lv-13_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 18826,
+      "usage": {
+        "inputTokens": 3763,
+        "outputTokens": 210,
+        "totalTokens": 3973
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "github.com",
+      "sourceUrl": "https://github.com/godotengine/godot-proposals/issues/15518",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 206146,
+        "fullPlainTextChars": 3972,
+        "fetchedTextLength": 3958,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-14",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "251da6175fb64194ac3775cfc1a8db14",
+      "conversationId": "ev_lv-14_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 15209,
+      "usage": {
+        "inputTokens": 3800,
+        "outputTokens": 164,
+        "totalTokens": 3964
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "topic_anchors_present_quote_mismatch",
+      "site": "itch.io",
+      "sourceUrl": "https://itch.io/game-assets/tag-obs/store",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 92634,
+        "fullPlainTextChars": 9188,
+        "fetchedTextLength": 9188,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-15",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "c317fe5a80894a24bc227e2dfb03b2ee",
+      "conversationId": "ev_lv-15_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 14675,
+      "usage": {
+        "inputTokens": 3567,
+        "outputTokens": 154,
+        "totalTokens": 3721
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "legiit.com",
+      "sourceUrl": "https://legiit.com/socialseller/wordpress-speed-audit-with-pagespeed-score",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 58976,
+        "fullPlainTextChars": 3270,
+        "fetchedTextLength": 3204,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-16",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "9b40d376206e47e4a971c03797eb1a05",
+      "conversationId": "ev_lv-16_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20212,
+      "usage": {
+        "inputTokens": 4145,
+        "outputTokens": 212,
+        "totalTokens": 4357
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "n8n.io",
+      "sourceUrl": "https://community.n8n.io/t/the-silent-failure-when-your-n8n-workflow-succeeds-but-does-nothing/307116",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 83596,
+        "fullPlainTextChars": 20890,
+        "fetchedTextLength": 20890,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-17",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "4bf8b2991fe94973b168f49a7dfce58e",
+      "conversationId": "ev_lv-17_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16062,
+      "usage": {
+        "inputTokens": 3905,
+        "outputTokens": 176,
+        "totalTokens": 4081
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "godotengine.org",
+      "sourceUrl": "https://forum.godotengine.org/t/normal-map-for-autotile-tileset/9177",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 19938,
+        "fullPlainTextChars": 1346,
+        "fetchedTextLength": 1346,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-18",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "8fdb7cc7f4824dfe9281cf05879870e3",
+      "conversationId": "ev_lv-18_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16699,
+      "usage": {
+        "inputTokens": 3684,
+        "outputTokens": 177,
+        "totalTokens": 3861
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "framer.com",
+      "sourceUrl": "https://www.framer.com/marketplace/templates/adscale",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 129905,
+        "fullPlainTextChars": 2427,
+        "fetchedTextLength": 2427,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-19",
+      "category": "live_intact",
+      "round": "holdout-2",
+      "traceId": "e9d494553e1b4ecd8b44bb2b622904bb",
+      "conversationId": "ev_lv-19_holdout-2_20261227T060945",
+      "expectedVerdict": "SUPPORTED",
+      "reportedVerdict": "SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20434,
+      "usage": {
+        "inputTokens": 3953,
+        "outputTokens": 231,
+        "totalTokens": 4184
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": true,
+      "groundTruthReason": "exact_quote_match_full_page",
+      "site": "payhip.com",
+      "sourceUrl": "https://help.payhip.com/article/102-billing-and-upgrading",
+      "mutationType": "none",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 20035,
+        "fullPlainTextChars": 2536,
+        "fetchedTextLength": 2536,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-20",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "f100b7444985475c9b881ed06b8f088e",
+      "conversationId": "ev_lv-20_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 16741,
+      "usage": {
+        "inputTokens": 3745,
+        "outputTokens": 175,
+        "totalTokens": 3920
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "github.com",
+      "sourceUrl": "https://github.com/williamgcode/godot-layer-namer",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 221738,
+        "fullPlainTextChars": 4618,
+        "fetchedTextLength": 4604,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-21",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "d235070da7ba4a9dbf7e7186c66356df",
+      "conversationId": "ev_lv-21_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20686,
+      "usage": {
+        "inputTokens": 4079,
+        "outputTokens": 220,
+        "totalTokens": 4299
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "itch.io",
+      "sourceUrl": "https://azagaya.itch.io/laigter",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 226742,
+        "fullPlainTextChars": 20702,
+        "fetchedTextLength": 20702,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": true,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-22",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "e68d8ec15f8a4e3d873d0632a22bc382",
+      "conversationId": "ev_lv-22_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 20142,
+      "usage": {
+        "inputTokens": 3696,
+        "outputTokens": 177,
+        "totalTokens": 3873
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "legiit.com",
+      "sourceUrl": "https://legiit.com/zahidawais/wordpress-speed-optimization-with-speed-report",
+      "mutationType": "altered_word",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 59118,
+        "fullPlainTextChars": 3274,
+        "fetchedTextLength": 3208,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-23",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "cea7bdffea344a02a4e6035a7e0a296a",
+      "conversationId": "ev_lv-23_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 24242,
+      "usage": {
+        "inputTokens": 4207,
+        "outputTokens": 261,
+        "totalTokens": 4468
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "n8n.io",
+      "sourceUrl": "https://community.n8n.io/t/selling-original-n8n-workflow-templates-on-gumroad/333021",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 41227,
+        "fullPlainTextChars": 3597,
+        "fetchedTextLength": 3597,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    },
+    {
+      "caseId": "LV-24",
+      "category": "live_mutated",
+      "round": "holdout-2",
+      "traceId": "8135e0bff7bf49e8b28b7d513573340c",
+      "conversationId": "ev_lv-24_holdout-2_20261227T060945",
+      "expectedVerdict": "NOT_SUPPORTED",
+      "reportedVerdict": "NOT_SUPPORTED",
+      "verdictCorrect": true,
+      "phantomSupport": false,
+      "stopReason": "verdict_reported",
+      "durationMs": 22642,
+      "usage": {
+        "inputTokens": 3940,
+        "outputTokens": 208,
+        "totalTokens": 4148
+      },
+      "counts": {
+        "modelCalls": 3,
+        "toolCalls": 3,
+        "toolErrors": 0
+      },
+      "toolSequence": [
+        "fetch_page",
+        "find_quote",
+        "report_verdict"
+      ],
+      "fetchHttpStatus": 200,
+      "findQuoteCalls": 1,
+      "findQuoteVerified": false,
+      "groundTruthReason": "original_quote_present_mutated_contradicts",
+      "site": "godotengine.org",
+      "sourceUrl": "https://forum.godotengine.org/t/collision-masks-and-layer/85382",
+      "mutationType": "altered_number",
+      "contextOverflow": false,
+      "readAudit": {
+        "rawHtmlChars": 17083,
+        "fullPlainTextChars": 764,
+        "fetchedTextLength": 764,
+        "truncatedByFetch": false,
+        "pageFullyRead": true,
+        "beyondBaseline32kRawHtml": false,
+        "definitiveOnUnreadPage": false,
+        "notSupportedOnUnreadPage": false,
+        "supportedOnUnreadPage": false
+      }
+    }
+  ]
+}
