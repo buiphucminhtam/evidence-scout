@@ -70,6 +70,6 @@ See `docs/trace-findings.md` for the full trace analysis. The untouched pre-fix 
 
 ## License and Disclosure
 
-MIT License (see `LICENSE`). Both the codebase and documentation were authored with AI assistance under the repository owner's authorization and responsibility.
+MIT License (see `LICENSE`). The code and documentation were produced by AI agents with the repository owner's permission.
 
 The fixtures in `fixtures/` are short test excerpts (98 to 273 characters of HTML) that quote or paraphrase public pages. Some were changed on purpose to be wrong, so do not use them as facts about the named services.
